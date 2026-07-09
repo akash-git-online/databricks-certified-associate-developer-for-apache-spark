@@ -1,7 +1,7 @@
 # Section 7 — Using Pandas API on Spark
 
 Study notes for the *Databricks Certified Associate Developer for Apache Spark* exam.
-Focus: **concepts, the "why", and the decisions** — not practice questions.
+Focus: **concepts, the "why", and the decisions**
 
 > **The one thing to keep straight:** this section bundles **two separate tools** that both mix "pandas" with "Spark" but solve *different* problems. Don't blur them.
 >
